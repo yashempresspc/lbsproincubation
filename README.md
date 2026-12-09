@@ -37,5 +37,7 @@ To collect applications online, connect the `onSubmit` handler in `src/pages/App
 
 ## Deploying
 
+- **GitHub Pages (live):** https://yashempresspc.github.io/lbsproincubation/ — to redeploy after changes, run `./deploy-gh-pages.ps1` in PowerShell. It builds with the `/lbsproincubation/` base path and force-pushes `dist/` to the `gh-pages` branch.
+
 - **Vercel:** `vercel.json` already sends every route to `index.html`.
 - **cPanel / Apache:** upload the contents of `dist/`. `.htaccess` (copied from `public/`) handles SPA routing.
