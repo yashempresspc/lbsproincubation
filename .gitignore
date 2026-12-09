@@ -1,0 +1,8 @@
+node_modules
+dist
+.env
+.env.local
+*.log
+
+# Source deck kept out of the public repo
+ppt.pdf
